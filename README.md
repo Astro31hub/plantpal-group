@@ -10,3 +10,5 @@ PlantPal aims to help users keep their plants healthy through simple monitoring 
 
 ## Team Members
 - Ian Miguel Castigador
+- Mat Joseph M Marino   
+- Angelo Gabriel Tisoy
